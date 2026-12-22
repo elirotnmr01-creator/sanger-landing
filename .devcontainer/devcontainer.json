@@ -1,0 +1,12 @@
+{
+  "name": "sanger-landing",
+  "forwardPorts": [
+    8000
+  ],
+  "portsAttributes": {
+    "8000": {
+      "label": "דף הנחיתה",
+      "onAutoForward": "notify"
+    }
+  }
+}
